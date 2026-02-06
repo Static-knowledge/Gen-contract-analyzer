@@ -1,0 +1,55 @@
+:root {
+    /* Colors */
+    --color-primary: #0F172A;
+    /* Deep Navy */
+    --color-surface: #F8FAFC;
+    /* Neutral background */
+    --color-accent: #2563EB;
+    /* Blue */
+    --color-success: #16A34A;
+    /* Green */
+    --color-warning: #F59E0B;
+    /* Orange */
+    --color-danger: #EF4444;
+    /* Red */
+    --color-muted: #6B7280;
+    /* Gray */
+
+    --color-text-primary: #0F172A;
+    --color-text-secondary: #64748B;
+    --color-text-inverse: #FFFFFF;
+
+    --color-background: #F8FAFC;
+    --color-card-bg: #FFFFFF;
+    --color-border: #E2E8F0;
+
+    /* Typography */
+    --font-primary: 'Inter', sans-serif;
+
+    /* Spacing */
+    --spacing-xs: 0.25rem;
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 1.5rem;
+    --spacing-xl: 2rem;
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+
+    /* Border Radius */
+    --radius-sm: 0.25rem;
+    --radius-md: 0.5rem;
+    --radius-lg: 0.75rem;
+    --radius-full: 9999px;
+}
+
+/* Dark Mode Support (Future proofing) */
+@media (prefers-color-scheme: dark) {
+    /* :root {
+     --color-background: #0F172A;
+     --color-card-bg: #1E293B;
+     --color-text-primary: #F8FAFC;
+  } */
+}
